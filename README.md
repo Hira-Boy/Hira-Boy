@@ -1,4 +1,4 @@
-# Hirantha Sooriyaarachchi
+# Hirantha Hasakalum Sooriyaarachchi
 
 I'm an HND in Computing student at ESOFT Metro Campus in Colombo, focusing on cyber security. I'm looking for an internship in **cyber security, IT support or networking**.
 
